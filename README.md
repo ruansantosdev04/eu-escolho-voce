@@ -1,7 +1,8 @@
+<img width="3200" height="1800" alt="capa (8)" src="https://github.com/user-attachments/assets/7e829b9b-b625-4b48-a1b2-9f07efffb075" />
 <img width="792" height="1640" alt="2-sem-tema" src="https://github.com/user-attachments/assets/d5824e0c-c50e-41af-8cce-8e5b0339dcf7" />
 <img width="3200" height="1800" alt="como-funciona" src="https://github.com/user-attachments/assets/3b4cfad3-08d8-42d8-9f83-9566e0645ba2" />
 <img width="792" height="1640" alt="1-inicial" src="https://github.com/user-attachments/assets/7a652ec3-9164-4d1e-8410-a0b0049f105b" />
-<img width="792" height="1640" alt="5-filme" src="https://github.com/user-attachments/assets/62c9f6c9-a1c1-4c0e-b406-0d047a68b9fd" /><img width="3200" height="1800" alt="capa (8)" src="https://github.com/user-attachments/assets/7e829b9b-b625-4b48-a1b2-9f07efffb075" />
+<img width="792" height="1640" alt="5-filme" src="https://github.com/user-attachments/assets/62c9f6c9-a1c1-4c0e-b406-0d047a68b9fd" />
 <img width="792" height="1640" alt="3-janta" src="https://github.com/user-attachments/assets/c99e9768-8687-4d3c-8e56-8a140accb847" />
 <img width="792" height="1640" alt="4-festa" src="https://github.com/user-attachments/assets/e3a17f07-cb07-477c-ae19-69dd39f8bd90" />
 
